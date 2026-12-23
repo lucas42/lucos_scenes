@@ -9,7 +9,7 @@ COPY --from=navbar lucos_navbar.js resources/public/
 
 RUN lein uberjar
 
-FROM eclipse-temurin:25-jdk-alpine
+FROM eclipse-temurin:25.0.5.1_2-jdk-alpine
 ARG VERSION
 ENV VERSION=$VERSION
 COPY --from=build /usr/src/app/target/uberjar/standalone.jar standalone.jar

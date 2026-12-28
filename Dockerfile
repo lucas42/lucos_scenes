@@ -1,4 +1,4 @@
-FROM lucas42/lucos_navbar:2.3.2 AS navbar
+FROM lucas42/lucos_navbar:2.3.4 AS navbar
 
 FROM clojure:temurin-27-lein-2.13.1-bookworm-slim AS build
 WORKDIR /usr/src/app
